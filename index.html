@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Merry Christmas 💛🎄</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="manifest" href="manifest.json">
+	<link href="https://fonts.googleapis.com/css2?family=Hanalei&family=Rancho&family=Rubik+Bubbles&family=Rubik+Gemstones&family=Rubik+Glitch+Pop&family=Sofia&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Rancho&family=Rubik+Glitch+Pop&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Rancho&family=Rubik+Glitch+Pop&family=Sofia&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#1f2a1f">
+</head>
+<body>
+    <div id="led-lights">
+      <div class="led" style="background-color: yellow;"></div>
+      <div class="led" style="background-color: red;"></div>
+      <div class="led" style="background-color: green;"></div>
+      <div class="led" style="background-color: blue;"></div>
+      <div class="led" style="background-color: yellow;"></div>
+	  <div class="led" style="background-color: red;"></div>
+      <div class="led" style="background-color: green;"></div>
+      <div class="led" style="background-color: blue;"></div>
+      <div class="led" style="background-color: yellow;"></div>
+
+      <!-- repeat as many as you want -->
+    </div>
+	<div id="led-left">
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+	  <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+    </div>
+
+    <div id="led-right">
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+	  <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+    </div>
+
+	<main>
+	  <h1>Merry Christmas!💌</h1>
+	  <p class="intro">
+	  Wishing you a joyous holiday season filled with love, laughter, and warmth. May your days be merry and bright!
+	  </p>
+	  <div class="music-container">
+        <button id="music-btn" aria-label="Toggle background music">
+         <span id="music-icon">🎵</span>
+         <span id="music-text">Play music</span>
+        </button>
+		<audio id="background-music" src="Coldplay - Christmas Lights.mp3"></audio>
+      </div>
+	  <div id="lyrics-container"></div>
+
+	  <section class="letters">
+	    <button onclick="openLetter(1)">This Year's Highlights</button>
+		<button onclick="openLetter(2)">Thank You</button>	
+		<button onclick="openLetter(3)">Next Year</button>
+	  </section>
+	  <section id="letter-1" class="letter hidden">
+	  <button class="close" onclick="closeLetter(1)">×</button>
+	    <p>As we reflect on this past year, we are grateful for the moments we've shared and the memories we've created. From family gatherings to quiet evenings by the fire, each experience has been a gift. We look forward to making even more cherished memories in the coming year.</p>
+	  </section>
+	  <section id="letter-2" class="letter hidden">
+	  <button class="close" onclick="closeLetter(2)">×</button>
+		<p>We want to extend our heartfelt thanks to everyone who has been a part of our journey this year. Your support, kindness, and love have meant the world to us. We are truly blessed to have such wonderful people in our lives.</p>
+	  </section>
+	  <section id="letter-3" class="letter hidden">
+	  <button class="close" onclick="closeLetter(3)">×</button>
+	    <p>As we look ahead to the new year, we are filled with hope and excitement for what lies ahead. We wish you all health, happiness, and success in the coming year. May it be a year of new opportunities and joyful experiences for everyone.</p>
+	  </section>
+	  <div id="christmas-tree">
+        <img src="tree.png" alt="Christmas Tree">
+      </div>
+	  <p style="text-align:center; font-size:0.9rem; opacity:0.8;">
+       Tip: You can save this page to your home screen so it’s always with you 💛
+      </p>
+	</main>
+	<div id="stars-container"></div>
+	<div id="background-animation"></div>
+	<script src="script.js"></script>
+</body>
